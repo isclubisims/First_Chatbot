@@ -1,0 +1,2 @@
+python -m pip install requests python-dotenv
+python chatbot_students.py
